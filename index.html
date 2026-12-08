@@ -604,12 +604,12 @@
         </ul>
       </article>
       <article class="entry">
-        <h3 class="entry-title">OpenBot｜多 Agent 运行时与云端任务网关</h3>
-        <p class="entry-summary">个人项目。开发云端任务网关，让用户在 Telegram 私聊或群聊中调用本机的 Codex 等编程 Agent，并在原会话中收到执行结果。</p>
+        <h3 class="entry-title">亚朵｜三大中台体系搭建</h3>
+        <p class="entry-summary">作为<strong>总架构师</strong>主导面向集团<strong>会员、商旅、OTA 三大渠道</strong>的亚朵中台体系搭建，统筹集团底层平台能力。</p>
         <ul class="entry-list">
-          <li>开发 <strong>Rust/Wasm 网关</strong>，通过 WebSocket 连接云端与本地执行主机。主机上报可用的 Agent，网关按租户和设备绑定关系分发任务。</li>
-          <li>实现<strong>任务去重与断线恢复</strong>。主机用 SQLite 持久化任务和待确认的执行结果，重连后重发未确认事件，避免因回执丢失而重复执行任务。</li>
-          <li>用 Python 编排本地与 GitHub Actions 共用的<strong>质量检查</strong>，覆盖 Linux 和 macOS。集成测试用脚本模拟编程 Agent，配合真实执行主机复现断线、回执丢失和重启场景。</li>
+          <li>从 0 到 1 搭建<strong>报价中心、用户中心和交易中心</strong>，通过多业务线抽象完成平台能力搭建。</li>
+          <li><strong>报价中心</strong>支持全集团全渠道房价、房态和房型元数据统一管理，有效支撑各渠道的价格管控；支持会员侧灵活活动报价，以及商旅和 OTA 灵活定制协议价格。</li>
+          <li><strong>交易中心</strong>统筹全集团交易订单流水，优化交易关系数据模型，建立基于版本号的数据一致性保证；通过 Schemaless 的 JSON 存储形态，降低大表数据变更风险，提升支撑业务迭代响应的灵活性。</li>
         </ul>
       </article>
     </section>
