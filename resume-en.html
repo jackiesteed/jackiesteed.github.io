@@ -6,8 +6,8 @@
   <title>Fangxue Zhang | Résumé</title>
 
   <!-- SEO Meta Tags -->
-  <meta name="description" content="Engineering résumé for Fangxue Zhang, covering AI developer tools, engineering productivity, and highly available systems.">
-  <meta name="keywords" content="Fangxue Zhang, AI developer tools, engineering productivity, Python, CI/CD, systems architecture">
+  <meta name="description" content="Engineering leadership résumé for Fangxue Zhang — retail and sales systems, core business platforms, and production AI agents.">
+  <meta name="keywords" content="Fangxue Zhang, Jackie, Engineering Leadership, Sales Systems, Core Business Platforms, AI Agents, System Architecture">
   <meta name="author" content="Fangxue Zhang">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
@@ -77,8 +77,6 @@
       transition: background-color 0.3s ease, box-shadow 0.3s ease;
     }
 
-
-
     /* Header Section */
     header.resume-header {
       display: flex;
@@ -98,10 +96,10 @@
       font-family: var(--font-serif);
       font-size: 2.2rem;
       font-weight: 700;
-      letter-spacing: 0.12em;
+      letter-spacing: normal;
       margin-bottom: 0.6rem;
       color: var(--primary-color);
-      font-variant: small-caps;
+      font-variant: normal;
     }
 
     .header-text h1 {
@@ -135,8 +133,8 @@
     }
 
     .profile-photo {
-      width: 100px;
-      height: 125px;
+      width: 80px;
+      height: 100px;
       object-fit: cover;
       border: none;
       border-radius: 2px;
@@ -180,7 +178,7 @@
       opacity: 0.8;
     }
 
-    /* Section Styling (LaTeX LaTeX style hrule) */
+    /* Section Styling (LaTeX style hrule) */
     section {
       margin-bottom: var(--section-margin);
     }
@@ -208,6 +206,7 @@
       display: flex;
       justify-content: space-between;
       align-items: baseline;
+      column-gap: 0.75rem;
       margin-bottom: 0.15rem;
     }
 
@@ -239,6 +238,15 @@
       border-radius: 3px;
     }
 
+    #education .entry-title {
+      display: inline;
+    }
+
+    #education .school-logo {
+      margin-left: 6px;
+      vertical-align: -2px;
+    }
+
     .entry-right {
       display: flex;
       align-items: baseline;
@@ -250,6 +258,7 @@
       font-weight: 500;
       font-variant-numeric: tabular-nums;
       color: var(--text-color);
+      white-space: nowrap;
     }
 
     .inline-subtitle {
@@ -271,7 +280,7 @@
       margin-top: 0.1rem;
       margin-bottom: 0.5rem;
       color: var(--text-color);
-      text-align: justify;
+      text-align: left;
     }
 
     .entry-list {
@@ -306,66 +315,6 @@
       content: none;
     }
 
-    .entry-list li {
-      margin-bottom: 0.25rem;
-      line-height: 1.5;
-      font-size: 0.95rem;
-      color: var(--text-color);
-      text-wrap: pretty;
-    }
-
-    /* Nested Multi-role Styling (for Qunar) */
-    .sub-entries-container {
-      margin-top: 0.5rem;
-      padding-left: 0.8rem;
-      border-left: 1px solid var(--rule-color);
-    }
-
-    .sub-entry {
-      margin-bottom: 0.8rem;
-    }
-
-    .sub-entry:last-child {
-      margin-bottom: 0;
-    }
-
-    .sub-entry-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      margin-bottom: 0.1rem;
-    }
-
-    .sub-entry-title {
-      font-size: 0.98rem;
-      font-weight: 700;
-      color: var(--text-color);
-    }
-
-    .sub-entry-date {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      font-variant-numeric: tabular-nums;
-    }
-
-    /* Skills List */
-    .skills-list {
-      list-style-type: none;
-    }
-
-    .skills-list li {
-      margin-bottom: 0.4rem;
-      font-size: 0.95rem;
-      line-height: 1.5;
-    }
-
-    .skills-list li strong {
-      font-weight: 700;
-      color: var(--primary-color);
-      display: inline-block;
-      min-width: 80px;
-    }
-
     /* Awards List */
     .award-item {
       display: flex;
@@ -391,23 +340,6 @@
       font-size: 0.9rem;
       white-space: nowrap;
       margin-left: 10px;
-    }
-
-    /* Evaluation List */
-    .evaluation-list {
-      list-style-type: none;
-    }
-
-    .evaluation-list li {
-      margin-bottom: 0.5rem;
-      font-size: 0.95rem;
-      line-height: 1.6;
-      text-wrap: pretty;
-    }
-
-    .evaluation-list li strong {
-      font-weight: 700;
-      color: var(--primary-color);
     }
 
     @media screen and (max-width: 680px) {
@@ -453,8 +385,8 @@
 
       .profile-photo {
         display: block;
-        width: 64px;
-        height: 80px;
+        width: 56px;
+        height: 70px;
       }
 
       .contact-info {
@@ -516,29 +448,20 @@
       body { display: block; padding: 0; background: white; }
       .resume-container { max-width: none; padding: 0; box-shadow: none; }
       header.resume-header { margin-bottom: 0.6rem; padding-bottom: 0.6rem; }
-      .profile-photo { width: 70px; height: 88px; }
+      h1 { font-size: 21pt; }
+      .profile-photo { width: 64px; height: 80px; }
       section, .entry { margin-bottom: 0.5rem; }
       h2 { margin: 0.65rem 0 0.35rem; break-after: avoid; }
-      .entry-header { break-after: avoid; }
-      .entry, .entry-list li { break-inside: avoid; }
-      .entry-list li, .entry-summary { font-size: 10pt; line-height: 1.48; }
-    }
-    h1 { letter-spacing: normal; font-variant: normal; }
-    .entry-summary { text-align: left; }
-    .entry-date { white-space: nowrap; }
-    .entry-header { column-gap: 0.75rem; }
-    @media print {
-      h1 { font-size: 21pt; }
-      #experience .entry { break-inside: auto; }
+      .entry-header { break-after: avoid; flex-wrap: wrap; }
       .entry-summary { break-after: avoid; }
       .entry-title { font-size: 11pt; }
-      .entry-header { flex-wrap: wrap; }
+      .entry, .entry-list li { break-inside: avoid; }
+      #experience .entry { break-inside: auto; }
+      .entry-list li, .entry-summary { font-size: 10pt; line-height: 1.48; }
     }
   </style>
 </head>
 <body>
-
-
 
   <!-- Main Resume Content -->
   <main class="resume-container">
@@ -547,7 +470,6 @@
     <header class="resume-header">
       <div class="header-text">
         <h1>Fangxue Zhang</h1>
-        <p class="focus">AI Developer Tools &amp; Engineering Productivity</p>
         <div class="contact-info">
           <div class="contact-row">
             <!-- Email -->
@@ -603,112 +525,130 @@
       </div>
     </header>
 
+    <!-- Summary -->
+    <section id="skills">
+      <h2>Summary</h2>
+      <p class="entry-summary">Hands-on engineering leader specializing in backend architecture, high-concurrency platforms, and building engineering teams (20–30 engineers). Deep domain expertise in <strong>automotive sales systems</strong> spanning marketing, leads, retail conversion, vehicle delivery, and owner operations, as well as shipping <strong>production AI agents</strong> and <strong>core business platforms</strong> from the ground up. <strong>ACM-ICPC Asia Regional silver medalist</strong>.</p>
+      <p class="entry-summary" style="margin-bottom: 0;"><strong>Core Areas:</strong> Automotive Sales Systems · Core Business Platforms · Production AI Agents (RAG, Knowledge Graph, ReAct) · High-Concurrency Architecture · Engineering Productivity &amp; AI-Assisted Development · Org Scaling</p>
+    </section>
+
+    <!-- Projects -->
     <section id="projects">
       <h2>Projects</h2>
       <article class="entry">
-        <h3 class="entry-title">Li Auto | Sales Knowledge Assistant</h3>
-        <p class="entry-summary">Contributed to the <strong>full-stack development</strong> of an in-house Q&amp;A agent that brings company knowledge and sales data into one conversation. Designed as a company-wide knowledge assistant, it serves <strong>10,000 frontline sales specialists</strong> and returns answers <strong>within 10 seconds end to end</strong>.</p>
+        <h3 class="entry-title">Li Auto | Sales Platform &amp; AI Knowledge Assistant</h3>
+        <p class="entry-summary">Modeled core domain entities across Li Auto’s sales pipeline—leads, customers, service tickets, and opportunities—into a unified <strong>sales data platform</strong> supporting multi-model retail operations. Built <strong>production AI agents</strong> on top of this platform to give frontline teams faster access to operational data and product knowledge.</p>
         <ul class="entry-list">
-          <li>Combined retrieval-augmented generation (RAG) over internal documents and sales policies with a knowledge graph that captures business relationships. Integrated public web search and made transcripts of customer follow-up calls searchable for analysis.</li>
-          <li>Modeled tickets, leads, customers, and their relationships in a <strong>business ontology</strong> so sales specialists can query their own records in natural language. Built dedicated endpoints with predefined retrieval logic to speed up frequent queries.</li>
-          <li>Organized unstructured competitor information in a knowledge graph so specialists can look up and compare competing products.</li>
-          <li>Established a <strong>Q&amp;A evaluation benchmark</strong> for comparing releases. Used ablation studies to isolate how individual changes affected answer quality and guide subsequent improvements.</li>
+          <li><strong>Sales Domain Architecture:</strong> Set service reliability standards, instituted regular domain-model reviews, and unified data schemas across multiple vehicle lines. Built a <strong>configurable lead-management platform</strong> covering ingestion, strategic routing, and conversion tracking to support varied retail workflows. Introduced a first-class <strong>Opportunity entity</strong>, giving headquarters and store teams end-to-end visibility into the sales pipeline to guide commercial decisions.</li>
+          <li><strong>Sales Knowledge Q&amp;A Agent:</strong> Exposed structured operational data (tickets, follow-ups, customer tags) through an <strong>ontology service</strong> with fine-grained <strong>access control</strong>, and organized unstructured content (vehicle specs, competitor comparisons, sales policies, call summaries) into a <strong>knowledge graph</strong>. Combined <strong>multi-path retrieval with a ReAct agent loop</strong> to serve <strong>10,000 frontline sales specialists</strong> through a single conversational interface, typically responding <strong>within 10 seconds</strong> end to end.</li>
         </ul>
       </article>
       <article class="entry">
-        <h3 class="entry-title">OpenBot | Multi-Agent Runtime and Cloud Task Gateway</h3>
-        <p class="entry-summary">Built a cloud gateway as a personal project. Users can invoke coding agents such as Codex on their own machines from a Telegram direct message or group chat and receive the result in the same conversation.</p>
+        <h3 class="entry-title">Atour | Core Business Platform</h3>
+        <p class="entry-summary">Led the architecture of Atour’s core business platform serving <strong>three core distribution channels—Membership, Corporate Travel, and OTAs</strong>—consolidating core hospitality services across the group.</p>
         <ul class="entry-list">
-          <li>Developed a <strong>Rust/WebAssembly gateway</strong> that connects to local execution hosts over WebSocket. Hosts advertise available agents, and the gateway dispatches tasks according to tenant and device bindings.</li>
-          <li>Implemented <strong>task deduplication and reconnect recovery</strong>. Hosts persist tasks and pending results in SQLite, then resend unacknowledged events after reconnecting so a lost acknowledgment does not trigger duplicate execution.</li>
-          <li>Wrote Python checks that run locally and in GitHub Actions on Linux and macOS. Integration tests pair scripted agents with a real execution host to reproduce disconnects, lost acknowledgments, and restarts.</li>
+          <li>Built the <strong>Pricing, User, and Transaction services</strong> from the ground up, abstracting shared capabilities across multiple business lines.</li>
+          <li><strong>Pricing Service:</strong> Centralized room rates, inventory availability, and room-type metadata across all channels for consistent price governance, supporting flexible member promotions alongside custom negotiated rates for corporate clients and OTA partners.</li>
+          <li><strong>Transaction Service:</strong> Unified order and payment ledgers across the group, redesigned the relational order schema with version-based optimistic concurrency for data consistency, and used schemaless JSON columns to avoid risky migrations on large tables and speed up feature delivery.</li>
         </ul>
       </article>
     </section>
 
+    <!-- Work Experience -->
     <section id="experience">
       <h2>Professional Experience</h2>
+
+      <!-- Li Auto -->
       <div class="entry">
         <div class="entry-header">
-          <span class="entry-title">Li Auto<img src="logos/lixiang.ico" alt="" class="inline-logo"></span>
+          <span class="entry-title">Li Auto<img src="logos/lixiang.ico" alt="Li Auto Logo" class="inline-logo"></span>
           <div class="entry-right">
-            <span class="inline-subtitle">Head of Sales Systems Engineering</span>
+            <span class="inline-subtitle">Head of Sales Engineering</span>
             <span class="entry-date">Jan 2022 – Present</span>
           </div>
         </div>
-        <p class="entry-summary">Lead a 20-person team responsible for the technical roadmap and architecture of sales systems, including AI agents for frontline sales and engineering support.</p>
+        <p class="entry-summary">Lead a 20-person engineering team modernizing Li Auto’s sales systems; led the rollout of domain-specific AI agents across sales operations in 2025–2026.</p>
         <ul class="entry-list">
-          <li>Built a <strong>sales support agent</strong> that investigates reported issues in production and test environments and tracks each ticket through closure.</li>
-          <li>Introduced AI-assisted coding and added quality checks to the development workflow so engineers can validate code earlier.</li>
-          <li>Oversee systems spanning marketing, lead management, retail conversion, vehicle delivery, and owner engagement. Built a team combining software engineering, data, and AI agent development.</li>
-          <li>Built a sales assistant that combines sales quality reviews with a sales knowledge graph to support lead follow-up, test drives, orders, and customer conversations on WeCom.</li>
-          <li>Built a voice-of-the-customer agent that analyzes feedback trends daily to inform company strategy.</li>
-          <li>Established a data-driven evaluation process to track agent quality across releases.</li>
-          <li>Led reliability improvements across core sales microservices. Implemented adaptive rate limiting and graceful degradation to handle traffic peaks during vehicle launches and ordering, meeting a <strong>99.99% SLA</strong> for core services.</li>
+          <li><strong>Sales Systems:</strong> Own systems across the marketing-to-lead (M2L) and lead-to-delivery (L2D) lifecycle—covering marketing, lead management, retail conversion, vehicle delivery, and owner engagement. Built a cross-functional team combining software engineering, data, and AI agent development.</li>
+          <li><strong>Sales AI Agents:</strong></li>
+          <li class="agent-breakdown-item"><strong>1. Sales Agent:</strong> Built a frontline sales assistant integrating automated QA reviews and a sales knowledge graph to support lead follow-up, test drives, order conversion, and WeCom customer outreach.</li>
+          <li class="agent-breakdown-item"><strong>2. VoC Agent:</strong> Built a Voice-of-the-Customer agent that tracks daily customer feedback trends to inform executive strategy.</li>
+          <li><strong>Engineering Productivity:</strong> Built a <strong>Sales Support Agent</strong> that automatically triages and investigates reported issues across production and staging environments and follows each ticket to closure. Drove end-to-end <strong>AI-assisted coding</strong> adoption across the team and added <strong>automated quality gates</strong> to catch defects early in development.</li>
         </ul>
       </div>
+
+      <!-- Atour -->
       <div class="entry">
         <div class="entry-header">
-          <span class="entry-title">Atour<img src="atour.png" alt="" class="inline-logo"></span>
+          <span class="entry-title">Atour<img src="atour.png" alt="Atour Logo" class="inline-logo"></span>
           <div class="entry-right">
-            <span class="inline-subtitle">Director of Engineering, Backend and Data</span>
+            <span class="inline-subtitle">Director of Engineering, Backend &amp; Data</span>
             <span class="entry-date">Jan 2018 – Dec 2021</span>
           </div>
         </div>
-        <p class="entry-summary">Reported to the CTO and managed 30 engineers across membership, shared platforms, and data. Built the engineering organization and its consumer, business, and shared systems. Oversaw app microservices, data infrastructure, and hotel pricing for a group with more than 50 million members in 2020.</p>
+        <p class="entry-summary">Reported to the CTO and managed 30 engineers across three teams (Membership, Core Platforms, and Data &amp; Algorithms). Built the engineering organization from the ground up and delivered the backend systems powering the consumer app, hotel PMS, and core business platforms for 50M+ members across all channels.</p>
         <ul class="entry-list">
-          <li>Designed and delivered a shared hotel pricing platform and restructured pricing, transactions, and user accounts as reusable services.</li>
-          <li>Led data platform and algorithm development, using data analysis and model improvements to inform commercial decisions.</li>
-          <li>Built Java middleware and standardized development and deployment workflows to streamline delivery.</li>
-          <li>Established engineering and coding standards, promoted technical knowledge sharing, and developed engineers for roles of increasing responsibility.</li>
+          <li>Designed and launched the shared hotel pricing service, refactoring pricing, transaction, and user account modules into reusable platform services.</li>
+          <li>Oversaw data infrastructure and applied machine learning teams, leveraging analytics and ranking/pricing models to support commercial decisions.</li>
+          <li>Built core engineering infrastructure and standardized CI/CD and release workflows to improve delivery speed and reliability.</li>
         </ul>
       </div>
+
+      <!-- Qunar -->
       <div class="entry">
         <div class="entry-header">
-          <span class="entry-title">Qunar<img src="logos/qunar.ico" alt="" class="inline-logo"></span>
+          <span class="entry-title">Qunar<img src="logos/qunar.ico" alt="Qunar Logo" class="inline-logo"></span>
           <div class="entry-right">
             <span class="inline-subtitle">Software Architect</span>
             <span class="entry-date">Apr 2014 – Jan 2018</span>
           </div>
         </div>
         <ul class="entry-list">
-          <li>Led the hotel search ranking team, overseeing retrieval system development and delivery against business metrics.</li>
-          <li>Led the redesign of the pricing platform and built a graph execution engine to run complex pricing logic in parallel. Independently designed a real-time monitor for hotel search conversion with millisecond granularity.</li>
-          <li>Led development of in-memory search for hotel group deals and movie tickets. Consolidated partner integrations behind a common interface to reduce production incidents.</li>
-          <li>Re-engineered the machine learning system for hotel ranking to deliver relevant results with low latency under high concurrency.</li>
+          <li><strong>Team Leadership:</strong> Led the hotel search ranking team, owning retrieval system development and core search conversion metrics.</li>
+          <li><strong>Architecture:</strong> Led the redesign of the hotel pricing platform and built a <strong>Graph Execution Engine</strong> to execute complex pricing workflows in parallel. Independently designed a real-time conversion monitoring system for hotel search.</li>
+          <li><strong>Search &amp; Integrations:</strong> Designed a high-concurrency vertical search system backed by an in-memory search engine; consolidated third-party supplier integrations behind a unified interface, significantly reducing production incidents.</li>
+          <li><strong>Machine Learning Systems:</strong> Re-engineered the machine learning hotel ranking stack to serve accurate results with low latency under peak traffic.</li>
         </ul>
       </div>
+
+      <!-- Sogou -->
       <div class="entry">
         <div class="entry-header">
-          <span class="entry-title">Sogou<img src="logos/sogou.ico" alt="" class="inline-logo"></span>
+          <span class="entry-title">Sogou<img src="logos/sogou.ico" alt="Sogou Logo" class="inline-logo"></span>
           <div class="entry-right">
             <span class="inline-subtitle">Software Engineer</span>
             <span class="entry-date">Jan 2012 – Apr 2014</span>
           </div>
         </div>
         <ul class="entry-list">
-          <li>Led development of an internal messaging client using DuiLib and the Chrome browser engine to deliver office notifications and render message details as web pages.</li>
-          <li>Reviewed Sogou’s browser engine source code and documented its internals in technical guides and an engineering wiki.</li>
-          <li>Developed both the frontend and backend of employee management and weekly reporting modules for the internal office platform.</li>
-          <li>Wrote a script interpreter in Python, implementing a lexer and parser to translate a custom language into efficient Python code with support for hooks during translation.</li>
-          <li>Led early development of an enterprise collaboration tool built around a cloud calendar.</li>
+          <li>Built internal collaboration and office tools full-stack, including an internal messaging client, core OA modules, and an early-stage cloud calendar product.</li>
+          <li>Built a custom script interpreter supporting compile-time action hooks and extensible script execution.</li>
         </ul>
       </div>
     </section>
 
+    <!-- Education & Honors -->
     <section id="education">
-      <h2>Education and Honors</h2>
+      <h2>Education</h2>
       <div class="entry">
         <div class="entry-header">
-          <span class="entry-title">Shandong University of Science and Technology<img src="logos/sdust.png" alt="" class="inline-logo school-logo"></span>
+          <span class="entry-title">Shandong University of Science and Technology<img src="logos/sdust.png" alt="SDUST Logo" class="inline-logo school-logo"></span>
           <span class="entry-date">2008 – 2012</span>
         </div>
-        <p class="entry-subtitle">Bachelor’s degree in Computer Science and Technology</p>
-        <ul class="entry-list">
-          <li><strong>ACM International Collegiate Programming Contest (ICPC)</strong> · Silver medals at the Beijing and Fuzhou Asia regional contests, 2011.</li>
+        <p class="entry-subtitle">B.E. in Computer Science and Technology</p>
+        <ul class="entry-list" style="margin-top: 0.2rem;">
+          <li>
+            <div style="display: flex; justify-content: space-between; align-items: baseline; width: 100%;">
+              <span class="award-name"><strong>ACM-ICPC Asia Regional Contest</strong> — Silver Medalist</span>
+              <span class="award-date">2011</span>
+            </div>
+            <div style="font-size: 0.9rem; color: var(--text-color); margin-top: 0.1rem;">Beijing and Fuzhou Regional Contests</div>
+          </li>
         </ul>
       </div>
     </section>
+
   </main>
+
 </body>
 </html>
